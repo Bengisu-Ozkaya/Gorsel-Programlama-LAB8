@@ -1,0 +1,14 @@
+# Build sonuçları (Derlenmiş dosyalar)
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio'ya özel yerel ve kullanıcı dosyaları
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Log ve Cache dosyaları
+*.log
+*.cache
